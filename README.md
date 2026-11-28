@@ -1,6 +1,6 @@
 # Monitoring Penjualan, Ketersediaan Stok & Kualitas Data Laporan FMCG (2022–2024)
 
-**Dashboard interaktif (Tableau Public):** [LINK TABLEAU PUBLIC]
+**Dashboard interaktif (Tableau Public):** (https://public.tableau.com:9443/views/FMCGSalesStockDataQualityMonitoring/MonitoringPenjualanStok?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 Proyek portofolio yang mensimulasikan pekerjaan staf *data management & analytics* di perusahaan FMCG: menerima laporan penjualan harian dari beberapa area dan kanal, **memvalidasi kualitas datanya lebih dulu**, lalu menyajikannya dalam dashboard untuk memantau penjualan, ketersediaan stok, dan efektivitas promosi.
 
